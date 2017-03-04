@@ -8,6 +8,7 @@ listen 메소드를 사용하여 포트 8081과 bind
 
 http.createServer() 의 매개변수로는 request와 response를 매개변수로 가지고있는 함수를 넣어준다.
 
+main.js
 ```
 var http = require("http");
 
@@ -26,3 +27,6 @@ http.createServer(function(request, response){
 }).listen(8081);
 console.log("Server running at http://127.0.0.1:8081");
 ```
+
+node main.js 로 web구현확인가능
+
