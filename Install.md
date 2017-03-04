@@ -6,7 +6,7 @@ apt-get install -y npm
 ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-helloworkl 로 동작하는지 확인
+동작하는지 확인
 
 main.js 파일 생성
 
